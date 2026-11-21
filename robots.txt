@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://institucional.clavius.dpdns.org/sitemap.xml
